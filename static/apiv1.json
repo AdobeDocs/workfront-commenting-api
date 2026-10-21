@@ -10,6 +10,11 @@
       "url": "https://developer.adobe.com/workfront-commenting-api/"
     }
   },
+  "servers": [
+    {
+      "url": "/comments"
+    }
+  ],
   "tags": [
     {
       "name": "Comments",
